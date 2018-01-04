@@ -3,3 +3,4 @@
 - [把 State 存放到 Store](3-store)
 - [修改 store 中的数据](4-action)
 - [动态订阅状态树](5-connect)
+- [添加多类数据](6-combine)
