@@ -1,3 +1,4 @@
 - [使用 create-react-app 创建开发环境](1-env)
 - [通过内部 State 实现评论功能](2-state)
 - [把 State 存放到 Store](3-store)
+- [修改 store 中的数据](4-action)
