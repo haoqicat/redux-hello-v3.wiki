@@ -7,3 +7,5 @@
 - [添加首页博客目录](7-post-pages)
 - [文章显示各自评论](8-relation)
 - [使用 action 创建函数](9-action)
+- [请求 API ](10-axios)
+- [使用 redux-thunk 执行异步操作](11-thunk)
