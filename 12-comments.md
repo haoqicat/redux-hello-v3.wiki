@@ -1,8 +1,8 @@
+# 评论功能调整
 
-
+评论相关的功能来重构一下。
 
 ### 请求 API 加载评论
-
 
 actions/index.js
 
@@ -77,3 +77,16 @@ const Comment = styled.div`
 CommentBox 中，把 t.text 改为 t.body ，同时添加了一个样式组件 Comment ，给每个评论加了个下划线。
 
 浏览器中，可以看到每篇文章的评论都可以正确加载。
+
+### 修复提交评论功能
+
+CommentBox.js
+
+```js
+    const comment = {
+      body: text,
+      postId: this.props.postId
+    }
+```
+
+评论功能现在不能用了，因为咱们提交的内容和 typicode 的格式有差异，调整一下即可，text 改为 body ，post 改为 postId 。
