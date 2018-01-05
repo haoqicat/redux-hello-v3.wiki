@@ -90,3 +90,5 @@ CommentBox.js
 ```
 
 评论功能现在不能用了，因为咱们提交的内容和 typicode 的格式有差异，调整一下即可，text 改为 body ，post 改为 postId 。
+
+浏览器中，看到可以提交评论了。
