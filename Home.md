@@ -9,3 +9,4 @@
 - [使用 action 创建函数](9-action)
 - [请求 API ](10-axios)
 - [使用 redux-thunk 执行异步操作](11-thunk)
+- [评论功能调整](12-comments)
