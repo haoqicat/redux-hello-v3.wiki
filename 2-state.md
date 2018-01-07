@@ -50,7 +50,7 @@ class CommentBox extends Component {
 
 先来定义一个 state 值 text ，来存放用户输入的内容，初始值设置为空字符串。
 
-常量 cmtForm 来存放 input 相关的 jsx 。多行内容需要用小括号括起来，另外每个变量也必须都包裹在一个标签内。使用受控组件的思路，其实 form 标签就可以不写了。直接写 input 标签，里面把 value 设置为 this.state.text ，这样 input 就被控制起来了，也就是用户再输入内容，input 中就不会有显示了。所以需要添加 onChange 事件的响应函数 handleChange 。
+常量 cmtForm 来存放 input 相关的 jsx 。多行内容需要用小括号括起来，所有内容都要包裹在一个节点内。使用受控组件的思路，其实 form 标签就可以不写了。直接写 input 标签，里面把 value 设置为 this.state.text ，这样 input 就被控制起来了，也就是用户再输入内容，input 中就不会有显示了。所以需要添加 onChange 事件的响应函数 handleChange 。
 
 定义 handleChange 函数，拿到事件对象 e ，e.preventDefault 阻止默认行为，然后把 text 这个 state 值更新为用户当前输入的内容，也就是 e.target.value 的值。
 
@@ -138,7 +138,7 @@ class CommentBox extends Component {
 
 导入 shortid 。
 
-submitCmt 中，解构赋值拿到用户输入的内容 text 。使用 shortid 来生成一个简单的 id 。新的 comments 数据存放到 comments 常量中，它应该是状态值中本来就有的 comments 在加上用户这次提交的评论。注意这里要使用 es6 展开运算符的形式来修改 comments ，千万不能使用 push ，因为 push 会导致 this.state.comments 被改变，违背了 immutability 也就是“不变性”原则。最后，在 stateState 接口中，用 es6 的简写形式，这样 comments 状态值就被正确的更新了。
+submitCmt 中，解构赋值拿到用户输入的内容 text 。使用 shortid 来生成一个简单的 id 。新的 comments 数据存放到 comments 常量中，它应该是状态值中本来就有的 comments 加上用户这次提交的评论。注意这里要使用 es6 展开运算符的形式来修改 comments ，千万不能使用 push ，因为 push 会导致 this.state.comments 被改变，违背了 immutability 也就是“不变性”原则。最后，在 setState 接口中，用 es6 的简写形式，这样 comments 状态值就被正确的更新了。
 
 浏览器中，可以看到提交评论成功了。
 
@@ -212,9 +212,10 @@ const CmtList = styled.div`
   }
 `
 ```
+
 把需要加样式的 html 标签，都改成 styled-components 的样式组件。
 
-FromWrap 中 display flexbox ，目的是让 Input 通过 flex-grow: 1 来沾满按钮之外的所有水平空间。用户选中状态，下划线是深粉色，其他时候都是灰色。
+FromWrap 中 display flexbox ，目的是让 Input 通过 flex-grow: 1 来占满按钮之外的所有水平空间。用户选中状态，Input 的底部边框是深粉色，其他时候都是灰色。
 
 Button 按钮就用深粉色。
 

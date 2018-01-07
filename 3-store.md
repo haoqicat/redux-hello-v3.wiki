@@ -48,6 +48,8 @@ const initialState = [
 const rootReducer = (state = initialState, action) => {
   return state
 }
+
+export default rootReducer
 ```
 
 创建 reducers/index.js 文件，定义 initialState ，中文意思是初始状态值，来存放评论数组。
@@ -58,7 +60,7 @@ const rootReducer = (state = initialState, action) => {
 
 ### 读取 store 中的数据
 
-那组件中如何读取这些 state 呢？
+那组件中如何读取 state 呢？
 
 ```js
 import store from '../store'
